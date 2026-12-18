@@ -1,0 +1,22 @@
+name: ✨ Fonctionnalité
+description: Proposer une amélioration ou une nouvelle fonctionnalité
+type: Feature
+labels: ["triage"]
+body:
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Problème
+      description: Quel besoin cette fonctionnalité couvre-t-elle ?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solution proposée
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives envisagées

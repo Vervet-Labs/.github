@@ -1,0 +1,15 @@
+name: 📋 Tâche
+description: Tâche interne de l'équipe
+type: Task
+body:
+  - type: textarea
+    id: objectif
+    attributes:
+      label: Objectif
+    validations:
+      required: true
+  - type: textarea
+    id: criteres
+    attributes:
+      label: Critères de fin
+      placeholder: "- [ ] ..."
