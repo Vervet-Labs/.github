@@ -1,8 +1,12 @@
 name: 📋 Task
 description: Internal team task
 type: Task
-labels: ["triage"]
+labels: ["triage", "type:chore"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to open an issue! Please search [existing issues](https://github.com/issues?q=org%3AVervet-Labs) first.
   - type: textarea
     id: goal
     attributes:
