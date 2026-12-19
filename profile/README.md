@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="vervet-labs.svg" alt="Vervet Labs" width="320">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="vervet-labs-dark.svg">
+    <img src="vervet-labs.svg" alt="Vervet Labs" width="320">
+  </picture>
 </p>
 
 <p align="center"><b>Une alerte précise par chemin d'attaque, pas du bruit.</b></p>
