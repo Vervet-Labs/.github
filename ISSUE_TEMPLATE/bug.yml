@@ -1,5 +1,5 @@
 name: 🐛 Bug
-description: Quelque chose ne fonctionne pas comme prévu
+description: Something does not work as expected
 type: Bug
 labels: ["triage"]
 body:
@@ -7,13 +7,13 @@ body:
     id: description
     attributes:
       label: Description
-      description: Ce qui se passe, et ce qui devrait se passer.
+      description: What happens, and what should happen instead.
     validations:
       required: true
   - type: textarea
     id: reproduction
     attributes:
-      label: Étapes pour reproduire
+      label: Steps to reproduce
       placeholder: |
         1. `chutter scan ./infra`
         2. ...
@@ -23,11 +23,12 @@ body:
     id: version
     attributes:
       label: Version
-      placeholder: "chutter --version"
+      placeholder: "output of chutter --version"
     validations:
       required: true
   - type: textarea
     id: logs
     attributes:
       label: Logs
+      description: Remove any secret, hostname or account ID first.
       render: shell
