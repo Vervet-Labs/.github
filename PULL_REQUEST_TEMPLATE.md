@@ -1,13 +1,14 @@
-<!-- Titre de la PR au format Conventional Commits : `feat(scope): description` -->
+<!-- Title: Conventional Commits, e.g. `feat(parser): support Terraform modules` -->
 
-## Quoi et pourquoi
+## What and why
 
 Closes #
 
-## Comment tester
+## How to test
 
 ## Checklist
 
-- [ ] Les tests passent en local
-- [ ] La doc est à jour si le comportement change
-- [ ] Aucun secret, nom d'hôte ou détail d'infrastructure réel n'est commité
+- [ ] Small, conventional commits (one logical step each)
+- [ ] Tests pass locally (`pytest`, `ruff check .`)
+- [ ] Docs updated if behaviour changes
+- [ ] No secret, hostname, IP or real infrastructure detail
