@@ -5,19 +5,19 @@
   </picture>
 </p>
 
-<p align="center"><b>Une alerte précise par chemin d'attaque, pas du bruit.</b></p>
+<p align="center"><b>One precise alarm per attack path, not noise.</b></p>
 
-Les singes vervets ont un cri d'alarme distinct pour chaque prédateur. Nous appliquons la même idée à la sécurité cloud : signaler les **chemins d'attaque réellement exploitables** dans l'infrastructure *avant* le déploiement, au lieu de noyer les équipes sous des centaines d'alertes isolées.
+Vervet monkeys have a distinct alarm call for each predator. We apply the same idea to cloud security: flag the **attack paths that can actually be exploited** in your infrastructure *before* it is deployed, instead of burying teams under hundreds of isolated warnings.
 
 ### 🛠️ Chutter
 
-[**Chutter**](https://github.com/Vervet-Labs/chutter) analyse votre infrastructure-as-code (Terraform AWS, Kubernetes) et les résultats de scanners comme Trivy ou Checkov, puis construit le **graphe des chemins d'attaque exploitables**, directement dans votre CI.
+[**Chutter**](https://github.com/Vervet-Labs/chutter) reads your infrastructure-as-code (Terraform for AWS, Kubernetes) and the findings of scanners such as Trivy or Checkov, then builds the **graph of exploitable attack paths**, right in your CI.
 
 ```bash
 pip install chutter
 chutter scan ./infra
 ```
 
-### 🤝 Contribuer
+### 🤝 Contributing
 
-Les contributions sont les bienvenues : lisez le [guide de contribution](https://github.com/Vervet-Labs/.github/blob/main/CONTRIBUTING.md) et notre [politique de sécurité](https://github.com/Vervet-Labs/.github/blob/main/SECURITY.md).
+External contributions are not open yet. See the [contributing guide](https://github.com/Vervet-Labs/.github/blob/main/CONTRIBUTING.md) and the [security policy](https://github.com/Vervet-Labs/.github/blob/main/SECURITY.md).
