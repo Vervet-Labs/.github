@@ -1,8 +1,12 @@
 name: ✨ Feature
 description: Suggest an improvement or a new feature
 type: Feature
-labels: ["triage"]
+labels: ["triage", "type:feat"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to open an issue! Please search [existing issues](https://github.com/issues?q=org%3AVervet-Labs) first.
   - type: textarea
     id: problem
     attributes:

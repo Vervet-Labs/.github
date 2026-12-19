@@ -1,8 +1,12 @@
 name: 🐛 Bug
 description: Something does not work as expected
 type: Bug
-labels: ["triage"]
+labels: ["triage", "type:fix"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to open an issue! Please search [existing issues](https://github.com/issues?q=org%3AVervet-Labs) first.
   - type: textarea
     id: description
     attributes:
