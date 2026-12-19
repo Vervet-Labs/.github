@@ -1,19 +1,19 @@
-# Politique de sécurité
+# Security policy
 
-## Signaler une vulnérabilité
+## Reporting a vulnerability
 
-**N'ouvrez pas d'issue publique.** Utilisez le signalement privé de GitHub :
-onglet **Security** du dépôt concerné → **Report a vulnerability**
-(par exemple [pour Chutter](https://github.com/Vervet-Labs/chutter/security/advisories/new)).
+**Do not open a public issue.** Use GitHub private vulnerability reporting:
+**Security** tab of the affected repository → **Report a vulnerability**
+(for Chutter: <https://github.com/Vervet-Labs/chutter/security/advisories/new>).
 
-Merci d'inclure : la version concernée, les étapes de reproduction et l'impact estimé.
+Please include the affected version, reproduction steps and the estimated impact.
 
-## Nos engagements
+## What to expect
 
-- Accusé de réception sous **72 heures**.
-- Évaluation et plan de correction sous **14 jours**.
-- Publication d'un avis de sécurité (GHSA) et crédit au rapporteur s'il le souhaite.
+- Acknowledgement within **72 hours**.
+- Assessment and remediation plan within **14 days**.
+- A published security advisory (GHSA), crediting the reporter if they wish.
 
-## Versions maintenues
+## Supported versions
 
-Seule la dernière version publiée reçoit des correctifs de sécurité.
+Only the latest release receives security fixes.
