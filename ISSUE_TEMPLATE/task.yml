@@ -1,15 +1,16 @@
-name: 📋 Tâche
-description: Tâche interne de l'équipe
+name: 📋 Task
+description: Internal team task
 type: Task
+labels: ["triage"]
 body:
   - type: textarea
-    id: objectif
+    id: goal
     attributes:
-      label: Objectif
+      label: Goal
     validations:
       required: true
   - type: textarea
-    id: criteres
+    id: done
     attributes:
-      label: Critères de fin
+      label: Definition of done
       placeholder: "- [ ] ..."
