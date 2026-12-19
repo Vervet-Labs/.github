@@ -1,0 +1,27 @@
+name: 📝 Documentation
+description: Missing, wrong or unclear documentation
+type: Task
+labels: ["triage", "type:docs"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping us improve the docs!
+  - type: input
+    id: location
+    attributes:
+      label: Where
+      description: File, page or section concerned.
+      placeholder: README.md, section "Getting started"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is missing or wrong
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested wording
