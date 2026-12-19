@@ -1,0 +1,30 @@
+name: 🔧 Refactor
+description: Improve existing code without changing its behaviour
+type: Task
+labels: ["triage", "type:refactor"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement! Describe the code as it is and what should change.
+  - type: textarea
+    id: current
+    attributes:
+      label: Current state
+      description: What the code does today and why it is a problem.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed changes
+      placeholder: |
+        - Extract the parsing logic into its own module
+        - Replace X with Y
+    validations:
+      required: true
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Benefits and risks
+      description: Readability, performance, testability... and what could break.
